@@ -106,6 +106,7 @@ AI tools for CI/CD, infrastructure management, monitoring, and deployment.
 | [Harness AI](https://harness.io) | AI-powered DevOps platform — CI/CD, feature flags, and cloud cost management with AIDA assistant | Freemium |
 | [Kubiya](https://kubiya.ai) | AI-powered DevOps assistant — conversational infrastructure management and workflow automation | Paid |
 | [env0](https://www.env0.com) | AI-enhanced IaC automation for Terraform, Pulumi, and CloudFormation with cost estimation | Freemium |
+| [ProPR](https://propr.dev/) | Runs isolated parallel coding agents to turn labeled GitHub issues into reviewable pull requests | Freemium |
 | [Spacelift](https://spacelift.io) | Infrastructure management with AI-powered drift detection and policy enforcement | Paid |
 | [k8sgpt](https://k8sgpt.ai) | AI-powered Kubernetes diagnostics — scans clusters and explains issues in plain English | Free (Open Source) |
 | [Firefly](https://www.firefly.ai) | AI-powered cloud asset management — discovers, codifies, and manages infrastructure | Paid |
