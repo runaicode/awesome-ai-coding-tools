@@ -61,6 +61,7 @@ Tools that analyze pull requests, catch bugs, and enforce standards.
 
 | Tool | Description | Pricing |
 |------|-------------|---------|
+| [CodeGuard Reviews](https://codeguard.hobbyhood.app/) | Reviews GitHub PRs with your own model key and reports file coverage | Freemium |
 | [CodeRabbit](https://coderabbit.ai) | AI-powered code review for GitHub/GitLab PRs — line-by-line feedback, security analysis, and auto-summaries | Freemium |
 | [Codacy](https://www.codacy.com) | Automated code quality with AI-powered review, security scanning, and coverage tracking | Freemium |
 | [Qodo (formerly CodiumAI)](https://www.qodo.ai) | AI code integrity platform — generates tests, reviews PRs, and suggests improvements | Freemium |
